@@ -1,0 +1,4 @@
+from .fmri_loader_multisubject import load_for_fig12, load_for_fig13, load_for_table5
+from .fmri_loader_single_subject import load_for_fig8, load_for_fig9, load_for_fig10, load_for_fig11, load_for_fig14, load_for_figa15
+from .synthetic_functions import FUNCTIONS, FUNCTIONS_2D, KERNEL_COMPARISON, ORDER_SELECTION, SOTA_COMPARISON, f_burst, f_complex, f_disc, f_high, f_hybrid, f_poly, f_sharp, f_smooth, f2d_additive, f2d_poly_sin, f2d_sharp_smooth
+__all__ = ['FUNCTIONS', 'FUNCTIONS_2D', 'KERNEL_COMPARISON', 'ORDER_SELECTION', 'SOTA_COMPARISON', 'f_burst', 'f_complex', 'f_disc', 'f_high', 'f_hybrid', 'f_poly', 'f_sharp', 'f_smooth', 'f2d_additive', 'f2d_poly_sin', 'f2d_sharp_smooth', 'load_for_fig8', 'load_for_fig9', 'load_for_fig10', 'load_for_fig11', 'load_for_fig12', 'load_for_fig13', 'load_for_fig14', 'load_for_figa15', 'load_for_table5']
